@@ -7419,8 +7419,8 @@
 
         /* Scroll Progress Bar & Floating Controls */
         #scrollProgressBar {
-            background: linear-gradient(90deg, #1B48E8 0%, #8B5CF6 60%, #4ADE80 100%) !important;
-            box-shadow: 0 0 10px rgba(27, 72, 232, 0.5) !important;
+            background: #1B48E8 !important;
+            box-shadow: 0 0 8px rgba(27, 72, 232, 0.35) !important;
         }
 
         #backToTopBtn {
@@ -8991,7 +8991,7 @@
         }
 
         .text-\[\#71717A\] {
-            color: #71717A;
+            color: #585862;
         }
 
         .text-\[\#3F3F46\] {
@@ -9019,15 +9019,15 @@
         }
 
         .text-white\/75 {
-            color: rgba(255, 255, 255, 0.75);
+            color: rgba(255, 255, 255, 0.88);
         }
 
         .text-white\/80 {
-            color: rgba(255, 255, 255, 0.8);
+            color: rgba(255, 255, 255, 0.92);
         }
 
         .text-white\/85 {
-            color: rgba(255, 255, 255, 0.85);
+            color: rgba(255, 255, 255, 0.94);
         }
 
         .text-white\/90 {
@@ -9561,81 +9561,12 @@
     </style>
 
     <style id="macbook-scroll-styles">
-        /* ======================================================================
-           NEW YEAR OFFER (MINIMAL HERO BANNER PILL)
-           ====================================================================== */
-        .fm-ny-offer-wrap {
-            margin-top: 14px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .fm-ny-offer-link {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            padding: 6px 14px;
-            border-radius: 9999px;
-            border: 1px solid rgba(255, 255, 255, 0.22);
-            background: rgba(255, 255, 255, 0.08);
-            color: rgba(255, 255, 255, 0.94);
-            font-family: 'Geist', -apple-system, BlinkMacSystemFont, sans-serif;
-            font-size: 11.5px;
-            font-weight: 500;
-            letter-spacing: 0.015em;
-            line-height: 1.35;
-            text-decoration: none;
-            transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-            pointer-events: auto;
-            max-width: 100%;
-            flex-wrap: wrap;
-        }
-
-        .fm-ny-offer-link:hover,
-        .fm-ny-offer-link:focus-visible {
-            background: rgba(255, 255, 255, 0.16);
-            border-color: rgba(255, 255, 255, 0.45);
-            color: #FFFFFF;
-            transform: translateY(-1px);
-        }
-
-        .fm-ny-dot {
-            width: 6px;
-            height: 6px;
-            border-radius: 9999px;
-            background: #4ADE80;
-            box-shadow: 0 0 8px rgba(74, 222, 128, 0.7);
-            flex-shrink: 0;
-        }
-
-        .fm-ny-sep {
-            opacity: 0.55;
-        }
-
-        .fm-ny-arrow {
-            display: inline-block;
-            transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-
-        .fm-ny-offer-link:hover .fm-ny-arrow,
-        .fm-ny-offer-link:focus-visible .fm-ny-arrow {
-            transform: translateX(2px);
-        }
-
-        @media (max-width: 480px) {
-            .fm-ny-offer-link {
-                font-size: 10.5px;
-                padding: 6px 12px;
-                gap: 5px;
-                text-align: center;
-                white-space: normal;
-            }
+        .overflow-x-clip {
+            overflow-x: clip;
         }
 
         /* ======================================================================
-           MACBOOK SCROLL SHOWCASE (STICKY ZERO-GAP · MOBILE & LAPTOP TUNED)
+           MACBOOK SCROLL SHOWCASE (ACETERNITY ARCHITECTURE · RESPONSIVE TUNED)
            ====================================================================== */
         #macbook-showcase {
             position: relative;
@@ -9658,57 +9589,32 @@
         .mac-scroll-stage {
             position: relative;
             width: 100%;
-            height: 180svh;
-            min-height: 1180px;
-            max-height: 1720px;
-            isolation: isolate;
-        }
-
-        .mac-sticky-viewport {
-            position: sticky;
-            top: 0;
-            width: 100%;
-            height: 100svh;
-            min-height: 540px;
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: center;
-            padding: 64px 16px 24px;
+            justify-content: flex-start;
+            padding: clamp(48px, 6.5vh, 84px) 16px clamp(48px, 7vh, 88px);
             perspective: 800px;
-            overflow: hidden;
-        }
-
-        @media (max-width: 1023px) {
-            .mac-scroll-stage {
-                height: 158svh;
-                min-height: 980px;
-                max-height: 1380px;
-            }
-
-            .mac-sticky-viewport {
-                padding: 58px 16px 20px;
-            }
+            isolation: isolate;
         }
 
         @media (max-width: 767px) {
             .mac-scroll-stage {
-                height: 145svh;
-                min-height: 780px;
-                max-height: 1120px;
+                padding: 40px 12px 44px;
             }
+        }
 
-            .mac-sticky-viewport {
-                min-height: 480px;
-                padding: 44px 12px 18px;
-                justify-content: center;
-            }
+        .mac-sticky-viewport {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
 
         .mac-title-wrap {
             width: 100%;
-            max-width: 44rem;
-            margin: 0 auto 1.75rem;
+            max-width: 46rem;
+            margin: 0 auto clamp(2rem, 4.2vh, 3.5rem);
             text-align: center;
             will-change: transform, opacity;
             transform: translate3d(0, 0, 0);
@@ -9719,7 +9625,7 @@
 
         @media (max-width: 767px) {
             .mac-title-wrap {
-                margin-bottom: 1rem;
+                margin-bottom: 1.5rem;
                 padding: 0 4px;
             }
         }
@@ -9727,8 +9633,8 @@
         .mac-title-heading {
             font-family: 'Instrument Serif', Georgia, serif;
             font-weight: 400;
-            font-size: clamp(1.65rem, 4.2vw, 3.35rem);
-            line-height: 1.06;
+            font-size: clamp(1.65rem, 4.1vw, 3.25rem);
+            line-height: 1.08;
             letter-spacing: -0.025em;
             color: #0B0B0F;
             margin: 0;
@@ -9739,23 +9645,24 @@
         }
 
         .mac-subtitle {
-            margin: 0.5rem auto 0;
-            max-width: 32rem;
+            margin: 0.6rem auto 0;
+            max-width: 34rem;
             font-family: 'Geist', -apple-system, BlinkMacSystemFont, sans-serif;
-            font-size: clamp(0.78rem, 1.05vw, 0.95rem);
+            font-size: clamp(0.8rem, 1.05vw, 0.95rem);
             color: #52525B;
-            line-height: 1.48;
+            line-height: 1.55;
+            text-wrap: balance;
         }
 
         .dark .mac-subtitle {
             color: #A1A1AA;
         }
 
-        /* Responsive scaler outer frame so scaled 32rem chassis never leaves blank space */
+        /* Responsive scaler outer frame sized dynamically to fit landed unfolded screen */
         .mac-device-frame {
             position: relative;
             width: 100%;
-            height: calc(34rem * var(--mac-rig-scale, 1));
+            height: calc(var(--mac-frame-h, 58rem) * var(--mac-rig-scale, 1));
             display: flex;
             justify-content: center;
             align-items: flex-start;
@@ -9772,13 +9679,12 @@
             transform-origin: top center;
             transform: scale(var(--mac-rig-scale, 1));
             perspective: 800px;
-            isolation: isolate;
         }
 
         /* Lid assembly (above Base in z-index so screen glides cleanly over keyboard) */
         .mac-lid-wrap {
             position: relative;
-            z-index: 4;
+            z-index: 10;
             width: 32rem;
             perspective: 800px;
         }
@@ -9791,7 +9697,7 @@
             background-color: #010101;
             padding: 0.5rem;
             transform: perspective(800px) rotateX(-25deg) translateZ(0px);
-            transform-origin: bottom;
+            transform-origin: bottom center;
             transform-style: preserve-3d;
         }
 
@@ -9816,9 +9722,9 @@
             padding: 0.5rem;
             transform-style: preserve-3d;
             transform-origin: top center;
-            transform: translate3d(0, 0, 0) rotateX(-28deg) scale3d(1.2, 0.6, 1);
+            transform: translate3d(0, 12px, 0) rotateX(-22deg) scale3d(1.04, 0.48, 1);
             will-change: transform;
-            box-shadow: 0 24px 54px -18px rgba(11, 11, 15, 0.45);
+            box-shadow: 0 26px 60px -18px rgba(11, 11, 15, 0.45);
         }
 
         .mac-screen-bezel {
@@ -9826,23 +9732,26 @@
             width: 100%;
             height: 100%;
             border-radius: 0.5rem;
-            background: #12131A;
+            background: #272729;
             overflow: hidden;
             contain: layout style paint;
-            border: 1px solid rgba(255, 255, 255, 0.09);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            flex-direction: column;
         }
 
         .mac-screen-camera {
             position: absolute;
-            top: 5px;
+            top: 2px;
             left: 50%;
             transform: translateX(-50%);
-            width: 5px;
-            height: 5px;
+            width: 4.5px;
+            height: 4.5px;
             border-radius: 9999px;
             background: #1f222e;
-            border: 0.5px solid rgba(255, 255, 255, 0.14);
-            z-index: 6;
+            border: 0.5px solid rgba(255, 255, 255, 0.18);
+            z-index: 8;
+            pointer-events: none;
         }
 
         .mac-screen-glare {
@@ -9856,11 +9765,12 @@
         /* Forge Studio Workspace inside Macbook Screen */
         .mac-os-ui {
             position: relative;
+            flex: 1;
             width: 100%;
-            height: 100%;
+            min-height: 0;
             display: flex;
             flex-direction: column;
-            background: radial-gradient(circle at 80% 10%, rgba(27, 72, 232, 0.22), transparent 55%), #0B0D14;
+            background: radial-gradient(circle at 82% 8%, rgba(27, 72, 232, 0.2), transparent 55%), #0B0D14;
             color: #F4F4F5;
             font-family: 'Geist', -apple-system, BlinkMacSystemFont, sans-serif;
             text-align: left;
@@ -9868,10 +9778,10 @@
         }
 
         .mac-os-topbar {
-            height: 26px;
-            padding: 0 10px;
+            height: 28px;
+            padding: 0 11px;
             border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-            background: rgba(17, 19, 28, 0.92);
+            background: rgba(17, 19, 28, 0.94);
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -9893,8 +9803,8 @@
 
         .mac-os-url {
             font-size: 9px;
-            color: rgba(255, 255, 255, 0.6);
-            background: rgba(255, 255, 255, 0.06);
+            color: rgba(255, 255, 255, 0.8);
+            background: rgba(255, 255, 255, 0.07);
             padding: 2px 10px;
             border-radius: 9999px;
             letter-spacing: 0.01em;
@@ -9906,7 +9816,7 @@
             gap: 4px;
             font-size: 8.5px;
             font-weight: 500;
-            color: #4ADE80;
+            color: #6EE7B7;
         }
 
         .mac-os-status::before {
@@ -9914,19 +9824,19 @@
             width: 5px;
             height: 5px;
             border-radius: 9999px;
-            background: #4ADE80;
+            background: #6EE7B7;
         }
 
         .mac-os-body {
             flex: 1;
             display: grid;
-            grid-template-columns: 112px 1fr;
+            grid-template-columns: 122px 1fr;
             min-height: 0;
         }
 
         .mac-os-sidebar {
             border-right: 1px solid rgba(255, 255, 255, 0.07);
-            padding: 10px 8px;
+            padding: 11px 9px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
@@ -9962,30 +9872,31 @@
         }
 
         .mac-os-nav-item {
-            font-size: 9px;
-            color: rgba(255, 255, 255, 0.58);
+            font-size: 8.8px;
+            color: rgba(255, 255, 255, 0.72);
             padding: 5px 7px;
             border-radius: 5px;
             display: flex;
             align-items: center;
             justify-content: space-between;
+            gap: 6px;
         }
 
         .mac-os-nav-item.is-active {
-            background: rgba(27, 72, 232, 0.24);
+            background: rgba(27, 72, 232, 0.28);
             color: #FFFFFF;
-            border: 1px solid rgba(99, 132, 255, 0.35);
+            border: 1px solid rgba(147, 197, 253, 0.35);
         }
 
         .mac-os-sidecard {
             padding: 7px 8px;
             border-radius: 6px;
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.07);
+            background: rgba(255, 255, 255, 0.045);
+            border: 1px solid rgba(255, 255, 255, 0.09);
         }
 
         .mac-os-main {
-            padding: 12px 14px;
+            padding: 13px 15px;
             display: flex;
             flex-direction: column;
             gap: 10px;
@@ -9994,7 +9905,7 @@
 
         .mac-os-header {
             display: flex;
-            align-items: flex-end;
+            align-items: center;
             justify-content: space-between;
             gap: 8px;
         }
@@ -10002,16 +9913,16 @@
         .mac-os-kicker {
             font-size: 8px;
             font-weight: 600;
-            letter-spacing: 0.1em;
+            letter-spacing: 0.09em;
             text-transform: uppercase;
-            color: #7BA0FF;
+            color: #93C5FD;
             margin-bottom: 2px;
         }
 
         .mac-os-title {
             font-family: 'Instrument Serif', Georgia, serif;
-            font-size: 19px;
-            line-height: 1.05;
+            font-size: 18.5px;
+            line-height: 1.08;
             color: #FFFFFF;
             font-weight: 400;
             margin: 0;
@@ -10020,7 +9931,7 @@
         .mac-os-pill {
             font-size: 8.5px;
             font-weight: 600;
-            padding: 4px 8px;
+            padding: 4px 9px;
             border-radius: 9999px;
             background: #1B48E8;
             color: #FFFFFF;
@@ -10034,7 +9945,7 @@
         }
 
         .mac-os-metric {
-            padding: 8px 9px;
+            padding: 8px 10px;
             border-radius: 7px;
             background: rgba(255, 255, 255, 0.04);
             border: 1px solid rgba(255, 255, 255, 0.08);
@@ -10042,7 +9953,7 @@
 
         .mac-os-metric-label {
             font-size: 7.5px;
-            color: rgba(255, 255, 255, 0.52);
+            color: rgba(255, 255, 255, 0.68);
             text-transform: uppercase;
             letter-spacing: 0.06em;
         }
@@ -10057,14 +9968,14 @@
 
         .mac-os-metric-sub {
             font-size: 7.5px;
-            color: #4ADE80;
+            color: #6EE7B7;
             margin-top: 1px;
         }
 
         .mac-os-grid {
             flex: 1;
             display: grid;
-            grid-template-columns: 1.35fr 1fr;
+            grid-template-columns: 1.32fr 1fr;
             gap: 8px;
             min-height: 0;
         }
@@ -10072,11 +9983,12 @@
         .mac-os-panel {
             padding: 9px 10px;
             border-radius: 7px;
-            background: rgba(255, 255, 255, 0.03);
+            background: rgba(255, 255, 255, 0.035);
             border: 1px solid rgba(255, 255, 255, 0.08);
             display: flex;
             flex-direction: column;
-            justify-content: space-between;
+            justify-content: flex-start;
+            gap: 8px;
         }
 
         .mac-os-panel-head {
@@ -10085,32 +9997,33 @@
             justify-content: space-between;
             font-size: 8.5px;
             font-weight: 600;
-            color: rgba(255, 255, 255, 0.88);
-            margin-bottom: 6px;
+            color: rgba(255, 255, 255, 0.92);
+            padding-bottom: 5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
         }
 
         .mac-os-code {
             font-family: 'JetBrains Mono', monospace;
-            font-size: 7.6px;
-            line-height: 1.48;
-            color: rgba(226, 232, 240, 0.84);
+            font-size: 8px;
+            line-height: 1.62;
+            color: #E2E8F0;
         }
 
         .mac-os-feed {
             display: flex;
             flex-direction: column;
-            gap: 5px;
+            gap: 6px;
         }
 
         .mac-os-feed-row {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            font-size: 8px;
-            padding: 4px 6px;
+            font-size: 8.2px;
+            padding: 5.5px 7px;
             border-radius: 5px;
-            background: rgba(255, 255, 255, 0.035);
-            color: rgba(255, 255, 255, 0.82);
+            background: rgba(255, 255, 255, 0.045);
+            color: rgba(255, 255, 255, 0.9);
         }
 
         /* Base Area (Keyboard + Trackpad) */
@@ -10122,7 +10035,7 @@
             overflow: hidden;
             border-radius: 1rem;
             background-color: #E5E7EB;
-            box-shadow: 0 22px 48px -20px rgba(11, 11, 15, 0.28), 0 0 0 1px rgba(0, 0, 0, 0.06) inset;
+            box-shadow: 0 22px 48px -20px rgba(11, 11, 15, 0.25), 0 0 0 1px rgba(0, 0, 0, 0.06) inset;
             contain: layout style paint;
         }
 
@@ -10151,6 +10064,7 @@
         .mac-deck-row {
             position: relative;
             display: flex;
+            align-items: stretch;
         }
 
         .mac-speaker-col {
@@ -10169,7 +10083,7 @@
         .mac-speaker-grid {
             margin-top: 0.5rem;
             display: flex;
-            height: 10rem;
+            height: 10.25rem;
             gap: 2px;
             padding: 0 0.5px;
             background-image: radial-gradient(circle, #08080A 0.5px, transparent 0.5px);
@@ -10191,7 +10105,7 @@
             width: 100%;
             flex-shrink: 0;
             gap: 2px;
-            justify-content: space-between;
+            justify-content: flex-start;
         }
 
         /* Lightweight backlit key glow for zero scroll lag */
@@ -10283,7 +10197,7 @@
         }
 
         .mac-kbtn-cap.is-arrow {
-            height: 0.75rem;
+            height: 0.68rem;
             width: 1.5rem;
         }
 
@@ -10311,7 +10225,7 @@
         .mac-arrow-cluster {
             margin-top: 2px;
             display: flex;
-            height: 1.5rem;
+            height: auto;
             width: 4.9rem;
             flex-direction: column;
             align-items: center;
@@ -10389,25 +10303,13 @@
 
         /* Reduced Motion Support: Static unfolded view, zero motion lag/discomfort */
         @media (prefers-reduced-motion: reduce) {
-
-            .fm-ny-offer-link,
-            .fm-ny-arrow,
             .mac-forge-badge {
                 transition: none !important;
                 transform: none !important;
             }
 
-            .mac-scroll-stage {
-                height: auto !important;
-                min-height: auto !important;
-                max-height: none !important;
-            }
-
-            .mac-sticky-viewport {
-                position: relative !important;
-                height: auto !important;
-                min-height: auto !important;
-                padding: 56px 12px !important;
+            .mac-device-frame {
+                --mac-frame-h: 61rem;
             }
 
             .mac-title-wrap {
@@ -10417,193 +10319,12 @@
             }
 
             .mac-lid-screen {
-                transform: translate3d(0, 0, 0) rotateX(0deg) scale3d(1, 1, 1) !important;
+                position: relative !important;
+                margin-top: 1.5rem !important;
+                margin-bottom: 1.5rem !important;
+                transform: none !important;
                 will-change: auto !important;
             }
-        }
-
-        /* ======================================================================
-           3D WORLDWIDE PARTNERS GLOBE & GLOBAL MOBILE RESPONSIVE REFINEMENTS
-           ====================================================================== */
-        .fm-globe-section {
-            position: relative;
-            margin-top: 3rem;
-            padding-top: 2.75rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.16);
-        }
-
-        .fm-globe-stage {
-            position: relative;
-            width: 100%;
-            max-width: 58rem;
-            margin: 1.5rem auto 0;
-            height: 480px;
-            overflow: hidden;
-            border: 1px solid rgba(255, 255, 255, 0.16);
-            background: radial-gradient(circle at 50% 45%, rgba(77, 166, 255, 0.16) 0%, rgba(11, 22, 68, 0.42) 60%, rgba(10, 22, 74, 0.72) 100%);
-        }
-
-        @media (max-width: 1023px) {
-            .fm-globe-stage {
-                height: 420px;
-            }
-        }
-
-        @media (max-width: 767px) {
-            .fm-globe-stage {
-                padding: 0 22px;
-            }
-        }
-
-        @media (max-width: 639px) {
-            .fm-globe-section {
-                margin-top: 2.25rem;
-                padding-top: 2rem;
-            }
-
-            .fm-globe-stage {
-                height: 330px;
-            }
-        }
-
-        #forgeGlobeCanvasWrap {
-            position: relative;
-            width: 100%;
-            height: 100%;
-        }
-
-        #forgeGlobeCanvasWrap canvas {
-            display: block;
-            width: 100% !important;
-            height: 100% !important;
-            outline: none;
-            cursor: grab;
-        }
-
-        #forgeGlobeCanvasWrap canvas:active {
-            cursor: grabbing;
-        }
-
-        #forgeGlobeMarkers {
-            position: absolute;
-            inset: 0;
-            pointer-events: none;
-            overflow: hidden;
-            z-index: 4;
-        }
-
-        .fm-globe-marker-btn {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 18px;
-            height: 18px;
-            padding: 0;
-            border: 1.5px solid rgba(255, 255, 255, 0.85);
-            border-radius: 9999px;
-            background: #12319E;
-            color: #FFFFFF;
-            overflow: hidden;
-            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
-            cursor: pointer;
-            pointer-events: auto;
-            transform: translate3d(-9999px, -9999px, 0);
-            transition: opacity 0.15s ease-out, box-shadow 0.2s ease, border-color 0.2s ease;
-            will-change: transform, opacity;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 7px;
-            font-weight: 700;
-            line-height: 1;
-        }
-
-        .fm-globe-marker-btn:hover,
-        .fm-globe-marker-btn.is-active {
-            border-color: #FFFFFF;
-            box-shadow: 0 0 0 3px rgba(77, 166, 255, 0.55), 0 8px 20px rgba(0, 0, 0, 0.55);
-            z-index: 10;
-        }
-
-        .fm-globe-marker-btn img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-        }
-
-        .fm-globe-loading {
-            position: absolute;
-            inset: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-direction: column;
-            gap: 8px;
-            font-size: 12px;
-            color: rgba(255, 255, 255, 0.78);
-            pointer-events: none;
-            z-index: 2;
-        }
-
-        .fm-globe-hud-top {
-            position: absolute;
-            top: 12px;
-            left: 12px;
-            right: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 8px;
-            pointer-events: none;
-            z-index: 6;
-            flex-wrap: wrap;
-        }
-
-        .fm-globe-hud-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 5px 11px;
-            background: rgba(11, 11, 15, 0.65);
-            border: 1px solid rgba(255, 255, 255, 0.22);
-            color: #FFFFFF;
-            font-size: 11px;
-            font-weight: 500;
-            border-radius: 9999px;
-            backdrop-filter: blur(6px);
-            -webkit-backdrop-filter: blur(6px);
-        }
-
-        .fm-globe-cities {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-            max-width: 58rem;
-            margin: 14px auto 0;
-            padding: 0 8px;
-        }
-
-        .fm-globe-city-btn {
-            min-height: 34px;
-            padding: 5px 12px;
-            font-size: 11.5px;
-            font-weight: 500;
-            color: rgba(255, 255, 255, 0.88);
-            background: rgba(255, 255, 255, 0.09);
-            border: 1px solid rgba(255, 255, 255, 0.22);
-            cursor: pointer;
-            transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-            touch-action: manipulation;
-        }
-
-        .fm-globe-city-btn:hover,
-        .fm-globe-city-btn.is-active {
-            background: #FFFFFF;
-            border-color: #FFFFFF;
-            color: #12319E;
         }
 
         /* Site-wide mobile & laptop text + button polish */
@@ -10611,10 +10332,14 @@
             max-width: 100%;
             height: auto !important;
             min-height: 34px !important;
-            padding: 4px 14px 4px 4px !important;
+            padding: 4px 16px 4px 4px !important;
             white-space: normal !important;
-            text-align: left;
+            text-align: center;
             line-height: 1.25;
+        }
+
+        #services-preview .service-depth-card .mt-5 span:last-child {
+            line-height: 1.35;
         }
 
         @media (max-width: 639px) {
@@ -10648,12 +10373,88 @@
                 min-height: 46px;
                 font-size: 13px;
             }
+        }
 
-            .fm-globe-city-btn {
-                font-size: 11px;
-                padding: 6px 10px;
-                min-height: 36px;
+        @media (max-width: 479px) {
+            #packages-services dl.grid-cols-3 {
+                grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
             }
+        }
+
+        /* Packages Section Enhancements: Currency Toggle, Card Line Clamping & Featured Navy Card */
+        #packages-services .apple-package-card .apple-body {
+            -webkit-line-clamp: 4;
+            line-clamp: 4;
+        }
+
+        #packages-services #website-dev-package-card.fm-navy-card {
+            margin-top: 1.25rem;
+            padding: 1.35rem 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        @media (min-width: 640px) {
+            #packages-services #website-dev-package-card.fm-navy-card {
+                flex-direction: row;
+                align-items: center;
+                justify-content: space-between;
+                padding: 1.65rem 1.85rem;
+            }
+        }
+
+        #packages-services #website-dev-package-card.fm-navy-card .apple-body {
+            -webkit-line-clamp: unset;
+            line-clamp: unset;
+            overflow: visible;
+        }
+
+        #packages-services #website-dev-package-card.fm-navy-card .apple-card-footer {
+            position: static !important;
+        }
+
+        .fm-currency-toggle {
+            display: inline-flex;
+            align-items: center;
+            border: 1px solid #D4D4D8;
+            background: #FFFFFF;
+            padding: 2px;
+            gap: 2px;
+            margin-top: 4px;
+        }
+
+        .fm-currency-btn {
+            font-family: 'Geist', sans-serif;
+            font-size: 11px;
+            font-weight: 600;
+            line-height: 1;
+            padding: 5px 9px;
+            min-height: 26px;
+            color: #52525B;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.18s ease, color 0.18s ease;
+        }
+
+        .fm-currency-btn:hover {
+            color: #0B0B0F;
+            background: #F4F4F6;
+        }
+
+        .fm-currency-btn.is-active {
+            background: #1B48E8;
+            color: #FFFFFF;
+        }
+
+        .fm-currency-btn:focus-visible {
+            outline: 2px solid #1B48E8;
+            outline-offset: 1px;
+        }
+
+        .fm-modal-cta {
+            min-height: 44px;
         }
     </style>
 
@@ -10849,17 +10650,6 @@
                             </svg>
                         </a>
                     </div>
-                    <div class="col fm-ny-offer-wrap">
-                        <a href="#enquiryModal" onclick="event.preventDefault(); openEnquiryModal('New Year Offer');"
-                            class="fm-ny-offer-link"
-                            aria-label="New Year Offer: Limited-time seasonal perks on new website and AI projects">
-                            <span class="fm-ny-dot" aria-hidden="true"></span>
-                            <span>New Year Offer</span>
-                            <span class="fm-ny-sep" aria-hidden="true">&middot;</span>
-                            <span>Seasonal perks on new builds</span>
-                            <span class="fm-ny-arrow" aria-hidden="true">&rarr;</span>
-                        </a>
-                    </div>
                 </div>
             </div>
 
@@ -11043,7 +10833,7 @@
                     <div class="mac-device-frame">
                         <div class="mac-device-rig" id="macDeviceRig">
                             <!-- Lid -->
-                            <div class="mac-lid-wrap">
+                            <div class="mac-lid-wrap" id="macLidWrap">
                                 <div class="mac-lid-back">
                                     <div class="mac-lid-back-inner">
                                         <span class="text-white" aria-hidden="true">
@@ -11091,8 +10881,8 @@
                                     </div>
                                 </div>
                                 <div class="mac-lid-screen" id="macLidScreen">
+                                    <div class="mac-screen-camera" aria-hidden="true"></div>
                                     <div class="mac-screen-bezel">
-                                        <div class="mac-screen-camera" aria-hidden="true"></div>
                                         <div class="mac-screen-glare" aria-hidden="true"></div>
                                         <div class="mac-os-ui" role="img"
                                             aria-label="Forge Softwares Studio interface displaying business websites, 24/7 AI assistants, and industry packages">
@@ -11143,12 +10933,12 @@
                                                     </div>
                                                     <div class="mac-os-sidecard">
                                                         <div
-                                                            style="font-size:7.5px;color:rgba(255,255,255,0.52);text-transform:uppercase;letter-spacing:0.06em;">
+                                                            style="font-size:7.5px;color:rgba(255,255,255,0.68);text-transform:uppercase;letter-spacing:0.06em;">
                                                             Delivery</div>
                                                         <div
                                                             style="font-size:10px;font-weight:600;color:#fff;margin-top:2px;">
                                                             7 &ndash; 9 Days</div>
-                                                        <div style="font-size:7.5px;color:#7BA0FF;margin-top:1px;">Zero
+                                                        <div style="font-size:7.5px;color:#CBD5E1;margin-top:1px;">Zero
                                                             monthly fee</div>
                                                     </div>
                                                 </div>
@@ -11180,50 +10970,50 @@
                                                         <div class="mac-os-panel">
                                                             <div class="mac-os-panel-head">
                                                                 <span>forge.config.ts</span>
-                                                                <span style="color:#4ADE80;">Ready</span>
+                                                                <span style="color:#6EE7B7;">Ready</span>
                                                             </div>
                                                             <div class="mac-os-code">
-                                                                <div><span style="color:#7BA0FF;">export const</span>
+                                                                <div><span style="color:#93C5FD;">export const</span>
                                                                     system
                                                                     = {</div>
                                                                 <div style="padding-left:8px;">responsive: <span
-                                                                        style="color:#4ADE80;">"mobile &amp;
+                                                                        style="color:#BAE6FD;">"mobile &amp;
                                                                         laptop"</span>,
                                                                 </div>
                                                                 <div style="padding-left:8px;">motion: <span
-                                                                        style="color:#4ADE80;">"smooth-scroll"</span>,
+                                                                        style="color:#BAE6FD;">"smooth-scroll"</span>,
                                                                 </div>
                                                                 <div style="padding-left:8px;">aiAgent: <span
-                                                                        style="color:#C084FC;">true</span>,</div>
+                                                                        style="color:#6EE7B7;">true</span>,</div>
                                                                 <div style="padding-left:8px;">domainYear1: <span
-                                                                        style="color:#C084FC;">"included"</span>,</div>
+                                                                        style="color:#6EE7B7;">"included"</span>,</div>
                                                                 <div style="padding-left:8px;">support: <span
-                                                                        style="color:#4ADE80;">"30-days"</span></div>
+                                                                        style="color:#BAE6FD;">"30-days"</span></div>
                                                                 <div>};</div>
                                                             </div>
                                                         </div>
                                                         <div class="mac-os-panel">
                                                             <div class="mac-os-panel-head">
                                                                 <span>Sector Systems</span>
-                                                                <span style="color:rgba(255,255,255,0.45);">4
+                                                                <span style="color:rgba(255,255,255,0.68);">4
                                                                     Live</span>
                                                             </div>
                                                             <div class="mac-os-feed">
                                                                 <div class="mac-os-feed-row">
                                                                     <span>Restaurant QR</span>
-                                                                    <span style="color:#4ADE80;">Ready</span>
+                                                                    <span style="color:#6EE7B7;">Ready</span>
                                                                 </div>
                                                                 <div class="mac-os-feed-row">
                                                                     <span>Real Estate</span>
-                                                                    <span style="color:#4ADE80;">Ready</span>
+                                                                    <span style="color:#6EE7B7;">Ready</span>
                                                                 </div>
                                                                 <div class="mac-os-feed-row">
                                                                     <span>Gym Automation</span>
-                                                                    <span style="color:#4ADE80;">Ready</span>
+                                                                    <span style="color:#6EE7B7;">Ready</span>
                                                                 </div>
                                                                 <div class="mac-os-feed-row">
                                                                     <span>Dental Clinic</span>
-                                                                    <span style="color:#4ADE80;">Ready</span>
+                                                                    <span style="color:#6EE7B7;">Ready</span>
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -12182,42 +11972,6 @@
                         </div>
                     </div>
                 </div>
-
-                <!-- Worldwide Partners & Clients Interactive 3D Globe (Aceternity Globe3D Architecture) -->
-                <div id="worldwide-clients" class="fm-globe-section px-4 sm:px-8 max-w-6xl mx-auto">
-                    <p class="text-[11px] font-medium uppercase tracking-[0.14em] text-white/75 mb-2 font-sans">
-                        Global Reach &bull; Rainawari to Worldwide
-                    </p>
-                    <h3 class="text-2xl sm:text-4xl lg:text-5xl font-bubbledot text-white tracking-tight">
-                        Our Partners &amp; Clients Worldwide
-                    </h3>
-                    <p class="text-white/80 text-xs sm:text-sm font-sans mt-2.5 max-w-xl mx-auto leading-relaxed">
-                        Drag to rotate the Earth or select a city below to explore where our websites, AI chatbots, and
-                        software systems serve clients around the world.
-                    </p>
-
-                    <div class="fm-globe-stage" id="forgeGlobeStage">
-                        <div class="fm-globe-hud-top">
-                            <span class="fm-globe-hud-pill" id="forgeGlobeStatusPill">
-                                <span class="w-2 h-2 rounded-full bg-[#4ADE80]" aria-hidden="true"></span>
-                                <span id="forgeGlobeActiveLabel">Global Network &middot; 14 Cities</span>
-                            </span>
-                            <span class="fm-globe-hud-pill hidden sm:inline-flex">Drag to Rotate</span>
-                        </div>
-                        <div class="fm-globe-loading" id="forgeGlobeLoading">
-                            <span class="w-5 h-5 border-2 border-white/40 border-t-white rounded-full animate-spin"
-                                aria-hidden="true"></span>
-                            <span>Loading 3D Earth...</span>
-                        </div>
-                        <div id="forgeGlobeCanvasWrap"
-                            aria-label="Interactive 3D Earth Globe showing Forge Softwares partner and client cities worldwide">
-                        </div>
-                        <div id="forgeGlobeMarkers" aria-hidden="false"></div>
-                    </div>
-
-                    <div class="fm-globe-cities" id="forgeGlobeCityList" role="group"
-                        aria-label="Select worldwide partner or client city"></div>
-                </div>
             </div>
         </section>
 
@@ -12924,7 +12678,7 @@
             style="font-family: var(--apple-font);">
             <meta itemprop="name" content="Packages / Services – Forge Digital Systems | Forge Softwares">
             <meta itemprop="description"
-                content="Service packages including Forge Restaurant Digital System, Forge Real Estate Digital System, Forge Gym Automation System, and Forge Dental Clinic Digital System with one-time payment pricing.">
+                content="Service packages including Forge Restaurant Digital System, Forge Real Estate Digital System, Forge Gym Automation System, Forge Dental Clinic Digital System, and Forge Website Development with one-time payment pricing.">
             <meta itemprop="url" content="https://forgesoftwares.in/#packages-services">
             <div class="w-full max-w-6xl mx-auto">
                 <!-- Clean Horizontal Header Row -->
@@ -12962,8 +12716,16 @@
                         </div>
                         <div>
                             <dt class="text-[#71717A] mb-1">Region Currency</dt>
-                            <dd class="font-semibold text-[#0B0B0F]" data-price-in="India (₹ INR)"
-                                data-price-us="United States ($ USD)">India (₹ INR)</dd>
+                            <dd class="font-semibold text-[#0B0B0F]">
+                                <span data-price-in="India (₹ INR)" data-price-us="United States ($ USD)"
+                                    class="block">India (₹ INR)</span>
+                                <span class="fm-currency-toggle" role="group" aria-label="Switch currency region">
+                                    <button type="button" id="pkgRegionBtn-IN" onclick="switchRegion('IN')"
+                                        class="fm-currency-btn is-active" aria-pressed="true">INR ₹</button>
+                                    <button type="button" id="pkgRegionBtn-US" onclick="switchRegion('US')"
+                                        class="fm-currency-btn" aria-pressed="false">USD $</button>
+                                </span>
+                            </dd>
                         </div>
                     </dl>
                 </div>
@@ -12995,9 +12757,8 @@
                                 </p>
                             </div>
                             <p itemprop="description" class="apple-body mt-3">
-                                An all-in-one digital solution designed to help restaurants establish a professional
-                                online presence, showcase their menu, receive customer enquiries and simplify customer
-                                interactions.
+                                Complete digital presence for restaurants with an interactive QR menu, table booking
+                                requests, WhatsApp integration and SEO setup.
                             </p>
                         </div>
 
@@ -13045,31 +12806,172 @@
                                 </p>
                             </div>
                             <p itemprop="description" class="apple-body mt-3">
-                            <div
-                                class="apple-card-footer shrink-0 relative z-10 flex sm:flex-col items-center sm:items-end justify-between gap-3 pt-3 sm:pt-0 border-t border-white/15 sm:border-t-0">
-                                <div class="sm:text-right">
-                                    <span id="packagePrice-web-range" itemprop="price" data-price-in="₹5,000 – ₹35,000"
-                                        data-price-us="$299 – $1,500" class="apple-price">₹5,000 – ₹35,000</span>
-                                    <p id="packageCurrency-web-range" data-currency-in="INR · 3 one-time plans"
-                                        data-currency-us="USD · 3 one-time plans"
-                                        class="apple-muted text-[11px] mt-0.5">
-                                        INR · 3 one-time plans
-                                    </p>
+                                Built for agencies and property developers to showcase listings, search filters,
+                                dedicated property pages, Maps and lead capture.
+                            </p>
+                        </div>
+
+                        <div
+                            class="apple-card-footer mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
+                            <span class="apple-muted text-[11px] font-medium">
+                                11 services
+                            </span>
+                            <button type="button" onclick="openPackageDetailModal('real-estate')"
+                                class="apple-card-trigger inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none">
+                                <span>View details</span>
+                                <span class="apple-action-dot" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-arrow-up-right w-3 h-3" aria-hidden="true">
+                                        <use href="#li-arrow-up-right" />
+                                    </svg>
+                                </span>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Package Card 3: Forge Gym Automation System -->
+                    <article itemscope itemtype="https://schema.org/Offer"
+                        class="apple-package-card group w-full h-full p-4 sm:p-5 flex flex-col justify-between reveal reveal-delay-200">
+                        <meta itemprop="priceCurrency" data-currency-code="true" content="INR">
+                        <div>
+                            <p class="apple-eyebrow">
+                                One-time payment
+                            </p>
+                            <h3 itemprop="name" class="apple-title mt-1.5 min-h-[2.5rem]">
+                                Forge Gym Automation System
+                            </h3>
+                            <div class="mt-2.5 pb-3 border-b apple-divider">
+                                <div class="flex items-baseline gap-1.5">
+                                    <span id="packagePrice-gym" itemprop="price" data-price-in="₹8,500"
+                                        data-price-us="$99" class="apple-price">₹8,500</span>
+                                    <span class="apple-muted text-[11px] font-medium" data-price-in="INR"
+                                        data-price-us="USD">INR</span>
                                 </div>
-                                <button type="button" onclick="openPackageDetailModal('website-dev')"
-                                    class="apple-card-trigger inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-white cursor-pointer focus:outline-none">
-                                    <span>View 3 plans</span>
-                                    <span class="apple-action-dot" aria-hidden="true">
-                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                            stroke-linecap="round" stroke-linejoin="round"
-                                            class="lucide lucide-arrow-up-right w-3 h-3" aria-hidden="true">
-                                            <use href="#li-arrow-up-right" />
-                                        </svg>
-                                    </span>
-                                </button>
+                                <p id="packageCurrency-gym" data-currency-in="INR · 30-day technical support"
+                                    data-currency-us="USD · 30-day technical support"
+                                    class="apple-muted text-[11px] mt-1">
+                                    INR · 30-day technical support
+                                </p>
                             </div>
+                            <p itemprop="description" class="apple-body mt-3">
+                                Digital growth and automation for gyms featuring membership plans, automated follow-ups,
+                                expiry reminders, WhatsApp alerts and promo videos.
+                            </p>
+                        </div>
+
+                        <div
+                            class="apple-card-footer mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
+                            <span class="apple-muted text-[11px] font-medium">
+                                12 services
+                            </span>
+                            <button type="button" onclick="openPackageDetailModal('gym')"
+                                class="apple-card-trigger inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none">
+                                <span>View details</span>
+                                <span class="apple-action-dot" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-arrow-up-right w-3 h-3" aria-hidden="true">
+                                        <use href="#li-arrow-up-right" />
+                                    </svg>
+                                </span>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Package Card 4: Forge Dental Clinic Digital System -->
+                    <article itemscope itemtype="https://schema.org/Offer"
+                        class="apple-package-card group w-full h-full p-4 sm:p-5 flex flex-col justify-between reveal reveal-delay-300">
+                        <meta itemprop="priceCurrency" data-currency-code="true" content="INR">
+                        <div>
+                            <p class="apple-eyebrow">
+                                One-time payment
+                            </p>
+                            <h3 itemprop="name" class="apple-title mt-1.5 min-h-[2.5rem]">
+                                Forge Dental Clinic Digital System
+                            </h3>
+                            <div class="mt-2.5 pb-3 border-b apple-divider">
+                                <div class="flex items-baseline gap-1.5">
+                                    <span id="packagePrice-dental" itemprop="price" data-price-in="₹42,500"
+                                        data-price-us="$499" class="apple-price">₹42,500</span>
+                                    <span class="apple-muted text-[11px] font-medium" data-price-in="INR"
+                                        data-price-us="USD">INR</span>
+                                </div>
+                                <p id="packageCurrency-dental" data-currency-in="INR · 30-day technical support"
+                                    data-currency-us="USD · 30-day technical support"
+                                    class="apple-muted text-[11px] mt-1">
+                                    INR · 30-day technical support
+                                </p>
+                            </div>
+                            <p itemprop="description" class="apple-body mt-3">
+                                Complete dental clinic platform with treatments showcase, dentist profiles, appointment
+                                booking, WhatsApp triage, clinic gallery and Maps.
+                            </p>
+                        </div>
+
+                        <div
+                            class="apple-card-footer mt-4 pt-3 border-t apple-divider flex items-center justify-between gap-2">
+                            <span class="apple-muted text-[11px] font-medium">
+                                10 services
+                            </span>
+                            <button type="button" onclick="openPackageDetailModal('dental')"
+                                class="apple-card-trigger inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-[#1d1d1f] cursor-pointer focus:outline-none">
+                                <span>View details</span>
+                                <span class="apple-action-dot" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-arrow-up-right w-3 h-3" aria-hidden="true">
+                                        <use href="#li-arrow-up-right" />
+                                    </svg>
+                                </span>
+                            </button>
+                        </div>
                     </article>
                 </div>
+
+                <!-- Featured Full-Width Card 5: Website Development Suite (3 Tiers Inside) -->
+                <article id="website-dev-package-card" itemscope itemtype="https://schema.org/Offer"
+                    class="apple-package-card fm-navy-card group w-full reveal">
+                    <meta itemprop="priceCurrency" data-currency-code="true" content="INR">
+                    <div class="relative z-10 max-w-2xl">
+                        <p class="apple-eyebrow">
+                            Website Development &middot; 3 One-Time Plans
+                        </p>
+                        <h3 itemprop="name" class="apple-title mt-1.5 text-xl sm:text-2xl">
+                            Forge Website Development (Basic, Pro &amp; Premium)
+                        </h3>
+                        <p itemprop="description" class="apple-body mt-2">
+                            Custom single-page, multi-page and animated flagship websites built for mobile &amp;
+                            desktop.
+                            Every plan includes 1st-year standard domain registration, 5 FREE custom promo posters
+                            (zero AI artwork) and 30-day technical support.
+                        </p>
+                    </div>
+
+                    <div
+                        class="apple-card-footer shrink-0 z-10 flex sm:flex-col items-center sm:items-end justify-between gap-3 pt-3 sm:pt-0 border-t border-white/15 sm:border-t-0">
+                        <div class="sm:text-right">
+                            <span id="packagePrice-web-range" itemprop="price" data-price-in="₹5,000 – ₹35,000"
+                                data-price-us="$299 – $1,500" class="apple-price">₹5,000 – ₹35,000</span>
+                            <p id="packageCurrency-web-range" data-currency-in="INR · 3 one-time plans"
+                                data-currency-us="USD · 3 one-time plans" class="apple-muted text-[11px] mt-0.5">
+                                INR · 3 one-time plans
+                            </p>
+                        </div>
+                        <button type="button" onclick="openPackageDetailModal('website-dev')"
+                            class="apple-card-trigger inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[-0.01em] text-white cursor-pointer focus:outline-none">
+                            <span>View 3 plans</span>
+                            <span class="apple-action-dot" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-arrow-up-right w-3 h-3" aria-hidden="true">
+                                    <use href="#li-arrow-up-right" />
+                                </svg>
+                            </span>
+                        </button>
+                    </div>
+                </article>
+            </div>
         </section>
 
         <section id="contact" class="py-16 sm:py-24 px-4 sm:px-8 lg:px-12 bg-white text-[#0B0B0F] w-full relative z-20">
@@ -13516,7 +13418,6 @@
                             <select id="preferredPlan" name="Package"
                                 class="w-full bg-white pl-10 pr-10 py-2.5 text-xs sm:text-sm font-mono focus:outline-none text-black appearance-none cursor-pointer relative z-10 rounded-2xl border-none min-h-[42px] font-bold">
                                 <option value="Consultation Call">General Enquiry / Discussion</option>
-                                <option value="New Year Offer">New Year Offer (Seasonal Project Perks)</option>
                                 <option value="Forge Restaurant Digital System">Forge Restaurant Digital System</option>
                                 <option value="Forge Real Estate Digital System">Forge Real Estate Digital System
                                 </option>
@@ -14362,33 +14263,6 @@
                                 <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#09090b]">
                                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                         stroke-linecap="round" stroke-linejoin="round"
-                                        class="lucide lucide-check w-3.5 h-3.5 text-[#09090b] shrink-0" <span
-                                        class="pl-6 sm:pl-0 text-neutral-600 leading-snug">
-                                        Capture and organise potential customer enquiries through the website.
-                                </span>
-                            </li>
-                            <li
-                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
-                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#09090b]">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                        stroke-linecap="round" stroke-linejoin="round"
-                                        class="lucide lucide-check w-3.5 h-3.5 text-[#09090b] shrink-0"
-                                        aria-hidden="true">
-                                        <use href="#li-check" />
-                                    </svg>
-                                    <span>Premium UGC-Style Property Showcase Videos</span>
-                                </span>
-                                <span class="pl-6 sm:pl-0 text-neutral-600 leading-snug">
-                                    Includes 5 premium UGC-style property showcase videos to present properties through
-                                    engaging, authentic-looking video content. Additional videos can be purchased
-                                    separately at an extra cost.
-                                </span>
-                            </li>
-                            <li
-                                class="py-2.5 first:pt-1 last:pb-1 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
-                                <span class="flex items-center gap-2.5 sm:w-64 shrink-0 font-medium text-[#09090b]">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                        stroke-linecap="round" stroke-linejoin="round"
                                         class="lucide lucide-check w-3.5 h-3.5 text-[#09090b] shrink-0"
                                         aria-hidden="true">
                                         <use href="#li-check" />
@@ -14409,7 +14283,7 @@
                             available separately at an additional cost.
                         </p>
                         <button type="button" onclick="requestPackageFromModal('Forge Real Estate Digital System')"
-                            class="inline-flex items-center justify-center py-2.5 px-6 rounded-full bg-[#09090b] text-white text-xs sm:text-[13px] font-semibold tracking-wide hover:bg-neutral-800 transition-colors cursor-pointer whitespace-nowrap">
+                            class="fm-modal-cta inline-flex items-center justify-center py-2.5 px-6 rounded-full bg-[#09090b] text-white text-xs sm:text-[13px] font-semibold tracking-wide hover:bg-neutral-800 transition-colors cursor-pointer whitespace-nowrap">
                             Get Started / Request This Package
                         </button>
                     </div>
@@ -14988,15 +14862,15 @@
                     <!-- Interactive Plan Inclusions Switcher -->
                     <div class="mt-5 flex flex-wrap items-center gap-2 border-b border-black/10 pb-3" role="tablist"
                         aria-label="Website package plans">
-                        <button type="button" id="webTierTab-basic" role="tab" onclick="selectWebsitePlanTab('basic')"
-                            class="web-tier-tab is-active">
+                        <button type="button" id="webTierTab-basic" role="tab" aria-selected="true"
+                            onclick="selectWebsitePlanTab('basic')" class="web-tier-tab is-active">
                             Basic Website
                         </button>
-                        <button type="button" id="webTierTab-pro" role="tab" onclick="selectWebsitePlanTab('pro')"
-                            class="web-tier-tab">
+                        <button type="button" id="webTierTab-pro" role="tab" aria-selected="false"
+                            onclick="selectWebsitePlanTab('pro')" class="web-tier-tab">
                             Pro Website
                         </button>
-                        <button type="button" id="webTierTab-premium" role="tab"
+                        <button type="button" id="webTierTab-premium" role="tab" aria-selected="false"
                             onclick="selectWebsitePlanTab('premium')" class="web-tier-tab">
                             Premium Website
                         </button>
@@ -15477,8 +15351,8 @@
                     </div>
 
                     <!-- Detail Panel 7: Premium Website -->
-                    <div id="pkgDetail-web-premium" class="hidden" style="font-family: var(--apple-font);">
-                        <div class="pb-5 pr-10 border-b border-black/10">
+                    <div id="pkgDetail-web-premium" class="hidden pt-4" style="font-family: var(--apple-font);">
+                        <div class="pb-4 border-b border-black/10">
                             <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#6e6e73]">
                                 Website Development &middot; Animated &amp; Motion-Based Plan
                             </p>
@@ -16016,6 +15890,18 @@
                 bannerSelect.value = regionCode;
             }
 
+            // Update inline currency toggle buttons inside Packages & Services
+            const btnIN = document.getElementById("pkgRegionBtn-IN");
+            const btnUS = document.getElementById("pkgRegionBtn-US");
+            if (btnIN) {
+                btnIN.classList.toggle("is-active", !isUS);
+                btnIN.setAttribute("aria-pressed", String(!isUS));
+            }
+            if (btnUS) {
+                btnUS.classList.toggle("is-active", isUS);
+                btnUS.setAttribute("aria-pressed", String(isUS));
+            }
+
             // Sync all region-aware prices and currency labels across every section
             if (typeof document.querySelectorAll === "function") {
                 document.querySelectorAll("[data-price-in][data-price-us]").forEach((el) => {
@@ -16145,12 +16031,15 @@
 
             // Initialize Apple Pricing Selector
             let initialRegion = "IN";
+            let bannerDismissed = false;
             try {
                 if (typeof localStorage !== "undefined") {
                     initialRegion = localStorage.getItem("forge_selected_region") || "IN";
+                    bannerDismissed = localStorage.getItem("forge_region_banner_dismissed") === "true";
                 }
             } catch (e) { }
             switchRegion(initialRegion);
+            if (bannerDismissed) dismissRegionBanner();
             selectPricingPlan("Forge Restaurant Digital System");
 
             // Burger Menu Interaction + Body Scroll Lock
@@ -16347,7 +16236,6 @@
                         'Pro Website': 'Pro Website',
                         'Premium Website': 'Premium Website',
                         'Website Development Consultation': 'Website Development Consultation',
-                        'New Year Offer': 'New Year Offer',
                         pro: 'Consultation Call'
                     };
                     contextField.value = contextMap[preferredInterest] || preferredInterest || 'Consultation Call';
@@ -16402,7 +16290,10 @@
                     const tab = document.getElementById(`webTierTab-${t}`);
                     if (subPanel) subPanel.classList.toggle('hidden', t !== normalized);
                     if (card) card.classList.toggle('is-selected', t === normalized);
-                    if (tab) tab.classList.toggle('is-active', t === normalized);
+                    if (tab) {
+                        tab.classList.toggle('is-active', t === normalized);
+                        tab.setAttribute('aria-selected', String(t === normalized));
+                    }
                 });
             };
             window.openPackageDetailModal = (pkgKey) => {
@@ -17438,32 +17329,38 @@
                 requestAnimationFrame(renderGrass);
             })();
 
-            // Sticky Zero-Gap 120fps Macbook Scroll Showcase Engine (Mobile & Laptop Calibrated)
+            // Aceternity MacbookScroll Engine (Mobile, Tablet & Laptop Responsive + Viewport Fitted)
             (function initMacbookScroll() {
                 const section = document.getElementById('macbook-showcase');
                 const stage = document.getElementById('macScrollStage');
-                const stickyVp = document.getElementById('macStickyViewport');
                 const rig = document.getElementById('macDeviceRig');
                 const titleWrap = document.getElementById('macTitleWrap');
                 const lidScreen = document.getElementById('macLidScreen');
-                if (!section || !stage || !stickyVp || !rig || !titleWrap || !lidScreen) return;
+                if (!section || !stage || !rig || !titleWrap || !lidScreen) return;
 
                 if (prefersReducedMotion) {
-                    const vw = window.innerWidth || document.documentElement.clientWidth || 1024;
-                    const rigScale = Math.min(1, Math.max(0.48, (vw - 24) / 564));
-                    stage.style.setProperty('--mac-rig-scale', rigScale.toFixed(4));
-                    titleWrap.style.opacity = '1';
-                    titleWrap.style.transform = 'none';
-                    lidScreen.style.transform = 'translate3d(0, 0, 0) rotateX(0deg) scale3d(1, 1, 1)';
+                    function syncReducedMotion() {
+                        const vw = window.innerWidth || document.documentElement.clientWidth || 1024;
+                        const rigScale = Math.min(1, Math.max(0.48, (vw - 24) / 536));
+                        stage.style.setProperty('--mac-rig-scale', rigScale.toFixed(4));
+                        stage.style.setProperty('--mac-frame-h', (rig.offsetHeight || 976).toFixed(1) + 'px');
+                        titleWrap.style.opacity = '1';
+                        titleWrap.style.transform = 'none';
+                        lidScreen.style.transform = 'none';
+                    }
+                    syncReducedMotion();
+                    window.addEventListener('resize', syncReducedMotion, { passive: true });
                     return;
                 }
 
                 let stageTopDoc = 0;
+                let scrollStart = 0;
                 let scrollRange = 1;
                 let isMobileMode = false;
-                let startScaleX = 1.15;
-                let maxScale = 1.42;
-                let glideY = 40;
+                let startScaleX = 1.04;
+                let startScaleY = 0.48;
+                let endScale = 1.42;
+                let endTranslateY = 580;
                 let rigScale = 1;
 
                 let targetProgress = 0;
@@ -17488,12 +17385,12 @@
                 }
 
                 function applyTransforms(p) {
-                    const scaleX = interpolate(p, [0, 0.48], [startScaleX, maxScale]);
-                    const scaleY = interpolate(p, [0, 0.48], [0.6, maxScale]);
-                    const rotateX = interpolate(p, [0.05, 0.48], [-28, 0]);
-                    const translateY = interpolate(p, [0, 0.55], [0, glideY]);
-                    const textY = interpolate(p, [0.02, 0.28], [0, -32]);
-                    const textOpacity = interpolate(p, [0.02, 0.24], [1, 0]);
+                    const scaleX = interpolate(p, [0, 0.42], [startScaleX, endScale]);
+                    const scaleY = interpolate(p, [0, 0.42], [startScaleY, endScale]);
+                    const rotateX = interpolate(p, [0.06, 0.14, 0.42], [-22, -22, 0]);
+                    const translateY = interpolate(p, [0, 0.86], [12, endTranslateY]);
+                    const textY = interpolate(p, [0, 0.34], [0, 48]);
+                    const textOpacity = interpolate(p, [0, 0.26], [1, 0]);
 
                     lidScreen.style.transform = `translate3d(0, ${translateY.toFixed(2)}px, 0) rotateX(${rotateX.toFixed(3)}deg) scale3d(${scaleX.toFixed(4)}, ${scaleY.toFixed(4)}, 1)`;
                     titleWrap.style.transform = `translate3d(0, ${textY.toFixed(2)}px, 0)`;
@@ -17504,33 +17401,37 @@
                     const vw = window.innerWidth || document.documentElement.clientWidth || 1024;
                     const vh = window.innerHeight || document.documentElement.clientHeight || 800;
                     isMobileMode = vw < 768;
-
-                    const titleH = titleWrap.offsetHeight || (isMobileMode ? 115 : 150);
-                    const vpPad = isMobileMode ? 88 : 112;
-                    const availH = Math.max(260, vh - titleH - vpPad);
+                    const titleH = titleWrap.offsetHeight || (isMobileMode ? 96 : 128);
 
                     if (isMobileMode) {
-                        startScaleX = 1.02;
-                        maxScale = 1.08;
-                        glideY = 22;
-                        const widthFit = (vw - 24) / (512 * maxScale + 12);
-                        const heightFit = (availH - 12) / 544;
-                        rigScale = Math.min(1, Math.max(0.46, Math.min(widthFit, heightFit)));
+                        rigScale = Math.min(1, Math.max(0.5, Math.min((vw - 24) / 528, (vh - titleH - 80) / 544)));
+                        startScaleX = 1.04;
+                        startScaleY = 0.48;
+                        const maxByWidth = (vw - 20) / (512 * rigScale);
+                        const maxByHeight = (vh - 80) / (384 * rigScale);
+                        endScale = Math.min(1.04, Math.max(0.92, Math.min(maxByWidth, maxByHeight)));
+                        endTranslateY = 544 + 24;
                     } else {
-                        startScaleX = 1.15;
-                        maxScale = Math.min(1.44, Math.max(1.12, (availH - 36) / 384));
-                        glideY = 42;
-                        const widthFit = (vw - 32) / (512 * maxScale + 32);
-                        const heightFit = (availH - 16) / 544;
-                        rigScale = Math.min(1, Math.max(0.58, Math.min(widthFit, heightFit)));
+                        rigScale = Math.min(1, Math.max(0.64, Math.min((vw - 48) / 760, (vh - titleH - 120) / 544)));
+                        startScaleX = 1.06;
+                        startScaleY = 0.48;
+                        const maxByWidth = (vw - 40) / (512 * rigScale);
+                        const maxByHeight = (vh - 96) / (384 * rigScale);
+                        endScale = Math.min(1.45, Math.max(1.05, Math.min(maxByWidth, maxByHeight)));
+                        endTranslateY = 544 + 36;
                     }
+
+                    const frameUnscaledH = endTranslateY + 384 * endScale;
                     stage.style.setProperty('--mac-rig-scale', rigScale.toFixed(4));
+                    stage.style.setProperty('--mac-frame-h', frameUnscaledH.toFixed(1) + 'px');
 
                     const scrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
                     const stageRect = stage.getBoundingClientRect();
                     stageTopDoc = stageRect.top + scrollY;
-                    const stageHeight = stageRect.height || 1200;
-                    scrollRange = Math.max(1, stageHeight - vh);
+                    const stageHeight = stageRect.height || 1100;
+                    scrollStart = stageTopDoc - vh * 0.25;
+                    const scrollEnd = stageTopDoc + stageHeight - vh * 0.90;
+                    scrollRange = Math.max(240, scrollEnd - scrollStart);
 
                     updateTargetProgress();
                     applyTransforms(currentProgress);
@@ -17538,7 +17439,7 @@
 
                 function updateTargetProgress() {
                     const scrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
-                    const raw = (scrollY - stageTopDoc) / scrollRange;
+                    const raw = (scrollY - scrollStart) / scrollRange;
                     targetProgress = Math.max(0, Math.min(1, raw));
                 }
 
@@ -17546,11 +17447,11 @@
                     const dt = lastTimestamp ? Math.min(0.05, Math.max(0.001, (now - lastTimestamp) / 1000)) : 0.016;
                     lastTimestamp = now;
 
-                    // Frame-rate-independent exponential smoothing for silky wheel & touch timing
-                    const alpha = 1 - Math.exp(-18 * dt);
+                    // Frame-rate-independent ultra-responsive smoothing
+                    const alpha = 1 - Math.exp(-36 * dt);
                     const diff = targetProgress - currentProgress;
 
-                    if (Math.abs(diff) < 0.00018) {
+                    if (Math.abs(diff) < 0.0005) {
                         currentProgress = targetProgress;
                         applyTransforms(currentProgress);
                         rafId = null;
@@ -17578,7 +17479,7 @@
                             isNearViewport = entry.isIntersecting;
                             if (isNearViewport) {
                                 updateTargetProgress();
-                                if (Math.abs(targetProgress - currentProgress) >= 0.00018 && !rafId) {
+                                if (Math.abs(targetProgress - currentProgress) >= 0.0005 && !rafId) {
                                     lastTimestamp = 0;
                                     rafId = requestAnimationFrame(tick);
                                 }
@@ -17588,7 +17489,7 @@
                                 lastTimestamp = 0;
                             }
                         });
-                    }, { rootMargin: '300px 0px' });
+                    }, { rootMargin: '500px 0px' });
                     visObs.observe(section);
                 }
 
@@ -17596,445 +17497,15 @@
                     new ResizeObserver(() => measureLayout()).observe(stage);
                 }
                 window.addEventListener('resize', measureLayout, { passive: true });
+                window.addEventListener('load', measureLayout, { passive: true });
                 window.addEventListener('scroll', onScroll, { passive: true });
+                if (document.fonts && document.fonts.ready) {
+                    document.fonts.ready.then(measureLayout).catch(() => { });
+                }
 
                 measureLayout();
                 currentProgress = targetProgress;
                 applyTransforms(currentProgress);
-            })();
-
-            // Worldwide Partners & Clients Interactive 3D Globe (Aceternity Globe3D Architecture)
-            (function initForgeGlobe3D() {
-                const section = document.getElementById('worldwide-clients');
-                const stage = document.getElementById('forgeGlobeStage');
-                const canvasWrap = document.getElementById('forgeGlobeCanvasWrap');
-                const markersLayer = document.getElementById('forgeGlobeMarkers');
-                const loadingEl = document.getElementById('forgeGlobeLoading');
-                const activeLabelEl = document.getElementById('forgeGlobeActiveLabel');
-                const cityListEl = document.getElementById('forgeGlobeCityList');
-                if (!section || !stage || !canvasWrap || !markersLayer) return;
-
-                const sampleMarkers = [
-                    { lat: 34.0837, lng: 74.7973, code: 'SXR', src: '', label: 'Srinagar (HQ)' },
-                    { lat: 28.6139, lng: 77.209, code: 'DEL', src: 'https://assets.aceternity.com/avatars/6.webp', label: 'New Delhi' },
-                    { lat: 25.2048, lng: 55.2708, code: 'DXB', src: 'https://assets.aceternity.com/avatars/10.webp', label: 'Dubai' },
-                    { lat: 51.5074, lng: -0.1278, code: 'LDN', src: 'https://assets.aceternity.com/avatars/2.webp', label: 'London' },
-                    { lat: 40.7128, lng: -74.006, code: 'NYC', src: 'https://assets.aceternity.com/avatars/1.webp', label: 'New York' },
-                    { lat: 48.8566, lng: 2.3522, code: 'PAR', src: 'https://assets.aceternity.com/avatars/5.webp', label: 'Paris' },
-                    { lat: 1.3521, lng: 103.8198, code: 'SIN', src: 'https://assets.aceternity.com/avatars/12.webp', label: 'Singapore' },
-                    { lat: 35.6762, lng: 139.6503, code: 'TYO', src: 'https://assets.aceternity.com/avatars/3.webp', label: 'Tokyo' },
-                    { lat: -33.8688, lng: 151.2093, code: 'SYD', src: 'https://assets.aceternity.com/avatars/4.webp', label: 'Sydney' },
-                    { lat: 55.7558, lng: 37.6173, code: 'MOW', src: 'https://assets.aceternity.com/avatars/7.webp', label: 'Moscow' },
-                    { lat: -22.9068, lng: -43.1729, code: 'RIO', src: 'https://assets.aceternity.com/avatars/8.webp', label: 'Rio de Janeiro' },
-                    { lat: 31.2304, lng: 121.4737, code: 'SHA', src: 'https://assets.aceternity.com/avatars/9.webp', label: 'Shanghai' },
-                    { lat: -34.6037, lng: -58.3816, code: 'BUE', src: 'https://assets.aceternity.com/avatars/11.webp', label: 'Buenos Aires' },
-                    { lat: 37.5665, lng: 126.978, code: 'SEL', src: 'https://assets.aceternity.com/avatars/13.webp', label: 'Seoul' }
-                ];
-
-                let focusCityFn = null;
-                let selectedIdx = 0;
-
-                function setActiveCityUI(idx) {
-                    selectedIdx = idx;
-                    const mk = sampleMarkers[idx];
-                    if (activeLabelEl && mk) {
-                        activeLabelEl.textContent = `${mk.label} · Worldwide Client Network`;
-                    }
-                    if (cityListEl) {
-                        cityListEl.querySelectorAll('.fm-globe-city-btn').forEach((btn, i) => {
-                            btn.classList.toggle('is-active', i === idx);
-                        });
-                    }
-                    markersLayer.querySelectorAll('.fm-globe-marker-btn').forEach((btn, i) => {
-                        btn.classList.toggle('is-active', i === idx);
-                    });
-                }
-
-                if (cityListEl) {
-                    const frag = document.createDocumentFragment();
-                    sampleMarkers.forEach((mk, idx) => {
-                        const btn = document.createElement('button');
-                        btn.type = 'button';
-                        btn.className = 'fm-globe-city-btn' + (idx === 0 ? ' is-active' : '');
-                        btn.textContent = mk.label;
-                        btn.addEventListener('click', () => {
-                            setActiveCityUI(idx);
-                            if (typeof focusCityFn === 'function') focusCityFn(mk);
-                        });
-                        frag.appendChild(btn);
-                    });
-                    cityListEl.appendChild(frag);
-                }
-
-                let initialized = false;
-                let isGlobeVisible = false;
-
-                async function mountThreeGlobe() {
-                    if (initialized) return;
-                    initialized = true;
-
-                    try {
-                        const THREE = await import('https://esm.sh/three@0.170.0');
-                        const { OrbitControls } = await import('https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js');
-
-                        const RADIUS = 2;
-                        const width = canvasWrap.clientWidth || 720;
-                        const height = canvasWrap.clientHeight || 460;
-
-                        const renderer = new THREE.WebGLRenderer({
-                            antialias: true,
-                            alpha: true,
-                            powerPreference: 'high-performance'
-                        });
-                        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-                        renderer.setSize(width, height, false);
-                        renderer.outputColorSpace = THREE.SRGBColorSpace;
-                        canvasWrap.innerHTML = '';
-                        canvasWrap.appendChild(renderer.domElement);
-
-                        const scene = new THREE.Scene();
-                        const camera = new THREE.PerspectiveCamera(45, width / height, 0.1, 1000);
-                        const getCamDist = (w) => (w < 540 ? RADIUS * 4.05 : RADIUS * 3.5);
-                        camera.position.set(0, 0, getCamDist(width));
-
-                        // Exact Aceternity Lighting
-                        scene.add(new THREE.AmbientLight(0xffffff, 0.65));
-                        const dirLightMain = new THREE.DirectionalLight(0xffffff, 1.5);
-                        dirLightMain.position.set(RADIUS * 5, RADIUS * 2, RADIUS * 5);
-                        scene.add(dirLightMain);
-                        const dirLightRim = new THREE.DirectionalLight(0x88ccff, 0.45);
-                        dirLightRim.position.set(-RADIUS * 3, RADIUS, -RADIUS * 2);
-                        scene.add(dirLightRim);
-
-                        function latLngToVec3(lat, lng, r) {
-                            const phi = (90 - lat) * (Math.PI / 180);
-                            const theta = (lng + 180) * (Math.PI / 180);
-                            const x = -(r * Math.sin(phi) * Math.cos(theta));
-                            const z = r * Math.sin(phi) * Math.sin(theta);
-                            const y = r * Math.cos(phi);
-                            return new THREE.Vector3(x, y, z);
-                        }
-
-                        // Instant procedural ocean + continents texture (zero wait, works offline too)
-                        function createFallbackEarthTexture() {
-                            const c = document.createElement('canvas');
-                            c.width = 1024;
-                            c.height = 512;
-                            const ctx = c.getContext('2d');
-                            const grad = ctx.createLinearGradient(0, 0, 0, 512);
-                            grad.addColorStop(0, '#103582');
-                            grad.addColorStop(0.5, '#0c2a6b');
-                            grad.addColorStop(1, '#092056');
-                            ctx.fillStyle = grad;
-                            ctx.fillRect(0, 0, 1024, 512);
-                            ctx.strokeStyle = 'rgba(136, 204, 255, 0.14)';
-                            ctx.lineWidth = 1;
-                            for (let x = 0; x <= 1024; x += 64) {
-                                ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, 512); ctx.stroke();
-                            }
-                            for (let y = 0; y <= 512; y += 64) {
-                                ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(1024, y); ctx.stroke();
-                            }
-                            ctx.fillStyle = 'rgba(77, 166, 255, 0.38)';
-                            const blobs = [
-                                [230, 160, 75, 45], [300, 315, 45, 70], [520, 145, 55, 35],
-                                [540, 275, 60, 75], [690, 175, 110, 60], [810, 330, 50, 38]
-                            ];
-                            blobs.forEach(([bx, by, rx, ry]) => {
-                                ctx.beginPath(); ctx.ellipse(bx, by, rx, ry, 0.2, 0, Math.PI * 2); ctx.fill();
-                            });
-                            const tex = new THREE.CanvasTexture(c);
-                            tex.colorSpace = THREE.SRGBColorSpace;
-                            return tex;
-                        }
-
-                        const globeMaterial = new THREE.MeshStandardMaterial({
-                            map: createFallbackEarthTexture(),
-                            bumpScale: 0.25,
-                            roughness: 0.7,
-                            metalness: 0.0
-                        });
-
-                        const globeMesh = new THREE.Mesh(new THREE.SphereGeometry(RADIUS, 64, 64), globeMaterial);
-                        const globeGroup = new THREE.Group();
-                        globeGroup.add(globeMesh);
-                        scene.add(globeGroup);
-
-                        // Async upgrade to NASA Blue Marble + Terrain Bump Map (matching Aceternity source)
-                        const texLoader = new THREE.TextureLoader();
-                        texLoader.setCrossOrigin('anonymous');
-                        texLoader.load(
-                            'https://unpkg.com/three-globe@2.31.0/example/img/earth-blue-marble.jpg',
-                            (earthTex) => {
-                                earthTex.colorSpace = THREE.SRGBColorSpace;
-                                earthTex.anisotropy = Math.min(16, renderer.capabilities.getMaxAnisotropy());
-                                globeMaterial.map = earthTex;
-                                globeMaterial.needsUpdate = true;
-                            },
-                            undefined,
-                            () => { /* keeps procedural blue marble fallback cleanly */ }
-                        );
-                        texLoader.load(
-                            'https://unpkg.com/three-globe@2.31.0/example/img/earth-topology.png',
-                            (bumpTex) => {
-                                bumpTex.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
-                                globeMaterial.bumpMap = bumpTex;
-                                globeMaterial.needsUpdate = true;
-                            },
-                            undefined,
-                            () => { }
-                        );
-
-                        // Static Fresnel Atmosphere Glow (matching Aceternity ShaderMaterial)
-                        const atmosphereMat = new THREE.ShaderMaterial({
-                            uniforms: {
-                                atmosphereColor: { value: new THREE.Color('#4da6ff') },
-                                intensity: { value: 0.72 },
-                                fresnelPower: { value: 2.6 }
-                            },
-                            vertexShader: `
-                                varying vec3 vNormal;
-                                varying vec3 vPosition;
-                                void main() {
-                                    vNormal = normalize(normalMatrix * normal);
-                                    vPosition = (modelViewMatrix * vec4(position, 1.0)).xyz;
-                                    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
-                                }
-                            `,
-                            fragmentShader: `
-                                uniform vec3 atmosphereColor;
-                                uniform float intensity;
-                                uniform float fresnelPower;
-                                varying vec3 vNormal;
-                                varying vec3 vPosition;
-                                void main() {
-                                    float fresnel = pow(1.0 - abs(dot(vNormal, normalize(-vPosition))), fresnelPower);
-                                    gl_FragColor = vec4(atmosphereColor, clamp(fresnel * intensity, 0.0, 1.0));
-                                }
-                            `,
-                            side: THREE.BackSide,
-                            transparent: true,
-                            depthWrite: false
-                        });
-                        const atmosphereMesh = new THREE.Mesh(new THREE.SphereGeometry(RADIUS, 64, 32), atmosphereMat);
-                        atmosphereMesh.scale.set(1.12, 1.12, 1.12);
-                        scene.add(atmosphereMesh);
-
-                        // Build 3D Marker Stems, Pin Tips, and Projected HTML Avatars
-                        const markerObjects = [];
-                        const upVec = new THREE.Vector3(0, 1, 0);
-                        const pinGeo = new THREE.ConeGeometry(0.022, 0.05, 8);
-
-                        sampleMarkers.forEach((mk, idx) => {
-                            const surfacePos = latLngToVec3(mk.lat, mk.lng, RADIUS * 1.002);
-                            const topPos = latLngToVec3(mk.lat, mk.lng, RADIUS * 1.16);
-                            const lineHeight = topPos.distanceTo(surfacePos);
-                            const centerPos = surfacePos.clone().lerp(topPos, 0.5);
-                            const dir = topPos.clone().sub(surfacePos).normalize();
-                            const quat = new THREE.Quaternion().setFromUnitVectors(upVec, dir);
-
-                            const stemMat = new THREE.MeshBasicMaterial({ color: 0x94a3b8, transparent: true, opacity: 0.65 });
-                            const stemMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.004, 0.004, lineHeight, 8), stemMat);
-                            stemMesh.position.copy(centerPos);
-                            stemMesh.quaternion.copy(quat);
-                            globeGroup.add(stemMesh);
-
-                            const tipMat = new THREE.MeshBasicMaterial({ color: idx === 0 ? 0xf97316 : 0xef4444 });
-                            const tipMesh = new THREE.Mesh(pinGeo, tipMat);
-                            tipMesh.position.copy(surfacePos);
-                            tipMesh.quaternion.copy(quat);
-                            globeGroup.add(tipMesh);
-
-                            const anchorObj = new THREE.Object3D();
-                            anchorObj.position.copy(topPos);
-                            globeGroup.add(anchorObj);
-
-                            const btn = document.createElement('button');
-                            btn.type = 'button';
-                            btn.className = 'fm-globe-marker-btn' + (idx === 0 ? ' is-active' : '');
-                            btn.setAttribute('aria-label', mk.label);
-                            btn.title = mk.label;
-
-                            if (mk.src) {
-                                const img = document.createElement('img');
-                                img.src = mk.src;
-                                img.alt = mk.label;
-                                img.draggable = false;
-                                img.loading = 'lazy';
-                                img.onerror = () => {
-                                    btn.textContent = mk.code;
-                                };
-                                btn.appendChild(img);
-                            } else {
-                                btn.textContent = mk.code;
-                            }
-
-                            btn.addEventListener('mouseenter', () => {
-                                stemMat.color.setHex(0xffffff);
-                                stemMat.opacity = 0.95;
-                                tipMat.color.setHex(0xf97316);
-                                if (activeLabelEl) activeLabelEl.textContent = `${mk.label} · Worldwide Client Network`;
-                            });
-                            btn.addEventListener('mouseleave', () => {
-                                stemMat.color.setHex(0x94a3b8);
-                                stemMat.opacity = 0.65;
-                                tipMat.color.setHex(selectedIdx === idx ? 0xf97316 : 0xef4444);
-                            });
-                            btn.addEventListener('click', () => {
-                                setActiveCityUI(idx);
-                                if (typeof focusCityFn === 'function') focusCityFn(mk);
-                            });
-
-                            markersLayer.appendChild(btn);
-                            markerObjects.push({ anchorObj, btn, stemMesh, tipMesh, tipMat, idx });
-                        });
-
-                        // OrbitControls (Exact Aceternity setup; zoom disabled so page scroll never gets trapped)
-                        const controls = new OrbitControls(camera, renderer.domElement);
-                        controls.enablePan = false;
-                        controls.enableZoom = false;
-                        controls.rotateSpeed = 0.4;
-                        controls.autoRotate = !prefersReducedMotion;
-                        controls.autoRotateSpeed = prefersReducedMotion ? 0 : 0.35;
-                        controls.enableDamping = true;
-                        controls.dampingFactor = 0.1;
-
-                        // Start oriented nicely toward India / Eurasia / Middle East
-                        const startTarget = latLngToVec3(28.6, 58.0, getCamDist(width));
-                        camera.position.copy(startTarget);
-                        controls.update();
-
-                        let focusAnim = null;
-                        focusCityFn = (mk) => {
-                            const dist = camera.position.length();
-                            const dest = latLngToVec3(mk.lat, mk.lng, dist);
-                            focusAnim = {
-                                from: camera.position.clone().normalize(),
-                                to: dest.normalize(),
-                                dist,
-                                t: 0
-                            };
-                        };
-
-                        if (loadingEl) loadingEl.style.display = 'none';
-
-                        const tempWorld = new THREE.Vector3();
-                        const tempProj = new THREE.Vector3();
-                        const tempCamDir = new THREE.Vector3();
-                        const tempMkDir = new THREE.Vector3();
-
-                        let globeRaf = null;
-                        let lastFrameTs = 0;
-
-                        function renderGlobeFrame(now) {
-                            if (!isGlobeVisible) {
-                                globeRaf = null;
-                                lastFrameTs = 0;
-                                return;
-                            }
-                            const dt = lastFrameTs ? Math.min(0.05, Math.max(0.001, (now - lastFrameTs) / 1000)) : 0.016;
-                            lastFrameTs = now;
-
-                            if (focusAnim) {
-                                focusAnim.t = Math.min(1, focusAnim.t + dt * 2.4);
-                                const ease = 1 - Math.pow(1 - focusAnim.t, 3);
-                                const dir = focusAnim.from.clone().lerp(focusAnim.to, ease).normalize();
-                                camera.position.copy(dir.multiplyScalar(focusAnim.dist));
-                                if (focusAnim.t >= 1) focusAnim = null;
-                            }
-
-                            controls.update();
-                            camera.updateMatrixWorld();
-
-                            const w = canvasWrap.clientWidth || width;
-                            const h = canvasWrap.clientHeight || height;
-                            tempCamDir.copy(camera.position).normalize();
-
-                            for (let i = 0; i < markerObjects.length; i++) {
-                                const m = markerObjects[i];
-                                m.anchorObj.getWorldPosition(tempWorld);
-                                tempMkDir.copy(tempWorld).normalize();
-                                const dot = tempMkDir.dot(tempCamDir);
-                                const visible = dot > 0.1;
-
-                                m.stemMesh.visible = visible;
-                                m.tipMesh.visible = visible;
-
-                                if (visible) {
-                                    tempProj.copy(tempWorld).project(camera);
-                                    const x = (tempProj.x * 0.5 + 0.5) * w;
-                                    const y = (-tempProj.y * 0.5 + 0.5) * h;
-                                    m.btn.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) translate(-50%, -50%)`;
-                                    m.btn.style.opacity = '1';
-                                    m.btn.style.pointerEvents = 'auto';
-                                } else {
-                                    m.btn.style.opacity = '0';
-                                    m.btn.style.pointerEvents = 'none';
-                                }
-                            }
-
-                            renderer.render(scene, camera);
-                            globeRaf = requestAnimationFrame(renderGlobeFrame);
-                        }
-
-                        function startGlobeLoop() {
-                            if (!globeRaf && isGlobeVisible) {
-                                lastFrameTs = 0;
-                                globeRaf = requestAnimationFrame(renderGlobeFrame);
-                            }
-                        }
-
-                        const handleGlobeResize = () => {
-                            const nw = canvasWrap.clientWidth || 320;
-                            const nh = canvasWrap.clientHeight || 320;
-                            camera.aspect = nw / nh;
-                            camera.updateProjectionMatrix();
-                            const curDist = camera.position.length();
-                            const targetDist = getCamDist(nw);
-                            if (Math.abs(curDist - targetDist) > 0.2) {
-                                camera.position.normalize().multiplyScalar(targetDist);
-                            }
-                            renderer.setSize(nw, nh, false);
-                            renderer.render(scene, camera);
-                        };
-                        if ('ResizeObserver' in window) {
-                            new ResizeObserver(handleGlobeResize).observe(stage);
-                        }
-                        window.addEventListener('resize', handleGlobeResize, { passive: true });
-
-                        renderer.render(scene, camera);
-                        startGlobeLoop();
-
-                        if ('IntersectionObserver' in window) {
-                            const obs = new IntersectionObserver((entries) => {
-                                entries.forEach((entry) => {
-                                    isGlobeVisible = entry.isIntersecting;
-                                    if (isGlobeVisible) startGlobeLoop();
-                                });
-                            }, { rootMargin: '150px 0px' });
-                            obs.observe(stage);
-                        }
-                    } catch (err) {
-                        if (loadingEl) {
-                            loadingEl.innerHTML = '<span>Worldwide client network active across 14+ cities</span>';
-                        }
-                    }
-                }
-
-                if ('IntersectionObserver' in window) {
-                    const lazyObs = new IntersectionObserver((entries) => {
-                        entries.forEach((entry) => {
-                            isGlobeVisible = entry.isIntersecting;
-                            if (entry.isIntersecting && !initialized) {
-                                mountThreeGlobe();
-                            }
-                        });
-                    }, { rootMargin: '350px 0px' });
-                    lazyObs.observe(stage);
-                } else {
-                    isGlobeVisible = true;
-                    mountThreeGlobe();
-                }
             })();
         });
     </script>
